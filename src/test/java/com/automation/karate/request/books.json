@@ -1,0 +1,22 @@
+{
+  "invalidAisle": {
+    "name": "Libro Test",
+    "isbn": "ISBN-TEST-001",
+    "aisle": "LETRAS",
+    "author": "Autor Test"
+  },
+  "integration": [
+    {
+      "name": "Clean Architecture",
+      "isbn": "978-0134494166",
+      "aisle": "611",
+      "author": "Robert C. Martin"
+    },
+    {
+      "name": "The Clean Coder",
+      "isbn": "978-0137081073",
+      "aisle": "612",
+      "author": "Robert C. Martin"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "book_name": "#string",
+  "isbn": "#string",
+  "aisle": "#string",
+  "author": "#string"
+}
